@@ -277,3 +277,34 @@ textarea.full-width {
     margin-bottom: 15px;
     line-height: normal; /* Remove o espaçamento de linha moderno */
 }
+
+/* Configuração do Container de Notícias */
+.grid-noticias {
+    display: grid;
+    /* Cria duas colunas de tamanhos iguais */
+    grid-template-columns: 1fr 1fr; 
+    /* Espaço entre as fotos e os textos */
+    gap: 30px; 
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo individual de cada card */
+.card-noticia {
+    text-align: center;
+}
+
+.card-noticia img {
+    width: 100%;       /* Faz a imagem ocupar a largura da coluna */
+    max-width: 400px;  /* Limita o tamanho para não estourar */
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.card-noticia p {
+    font-size: 14px;
+    margin: 5px 0;
+    color: #333;
+}
